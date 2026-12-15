@@ -69,6 +69,3 @@ Estudiante de Medicina y apasionado por la Ciencia de Datos aplicada a la Salud 
 🔗 [Mi perfil de GitHub](https://github.com/carlosbedon2005)
 
 ---
-
-## 📸 Captura de Pantalla
-![Consulta de géneros](consulta_generos.png)
