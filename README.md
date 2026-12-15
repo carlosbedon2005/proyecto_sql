@@ -17,13 +17,13 @@ Este proyecto consiste en el análisis de una base de datos relacional real util
 * **Control de Versiones:** Git y GitHub 🐙
 
 ## 📌 4. Estructura del Repositorio
-
+```text
 proyecto-sql-chinook/
 │
-├── README.md                  # Documentación del proyecto
-├── consultas_chinook.sql      # Archivo con todas las consultas SQL organizadas
-└── consulta_generos.png       # Captura de pantalla del resultado del análisis de géneros
-
+├── README.md
+├── consultas_chinook.sql
+└── consulta_generos.png
+```
 ## 📌 5. Temas Practicados
 * Filtrado de datos con condiciones (`WHERE`).
 * Ordenamiento de resultados (`ORDER BY ASC/DESC`).
