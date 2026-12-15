@@ -17,7 +17,7 @@ Este proyecto consiste en el análisis de una base de datos relacional real util
 * **Control de Versiones:** Git y GitHub 🐙
 
 ## 📌 4. Estructura del Repositorio
-```text
+
 proyecto-sql-chinook/
 │
 ├── README.md                  # Documentación del proyecto
